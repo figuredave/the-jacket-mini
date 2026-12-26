@@ -1,0 +1,1 @@
+{"kind": "check-run", "results": {"Order sheet against the bake list, out loud, before the first tray goes in": "PASS", "Oven timer is set before the tray, never after": "PASS", "Till and sheet agree before the door locks": "PASS"}, "at": "2026-12-26T20:10:36"}
